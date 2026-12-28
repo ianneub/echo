@@ -41,7 +41,7 @@ For production deployment with reverse proxy, see the **[Production Deployment G
 
 ### Prerequisites
 
-- [Bun](https://bun.sh) v1.0+
+- [Bun](https://bun.sh) v1.5+
 
 ### Install dependencies
 

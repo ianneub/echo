@@ -1,7 +1,8 @@
 import { useState, type FormEvent } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import { Button } from "@/components/ui/button";
-import { Terminal, Zap, Eye, ArrowRight, Github, Filter } from "lucide-react";
+import { GithubIcon } from "@/components/GithubIcon";
+import { Terminal, Zap, Eye, ArrowRight, Filter } from "lucide-react";
 
 const INSPECT_DOMAIN =
   (typeof window !== "undefined" && window.__INSPECT_DOMAIN__) ||
@@ -47,7 +48,7 @@ export function Home() {
             aria-label="View on GitHub"
           >
             <Button variant="ghost" size="icon">
-              <Github className="h-5 w-5" />
+              <GithubIcon className="h-5 w-5" />
             </Button>
           </a>
         </div>

@@ -8,7 +8,7 @@ Echo is a real-time HTTP request inspector. Users create a unique subdomain URL 
 
 ## Tech Stack
 
-- **Runtime**: Bun 1.3.3
+- **Runtime**: Bun 1.5.0
 - **Backend**: Hono framework
 - **Frontend**: React 19 + Vite + Tailwind CSS 4
 - **UI Components**: shadcn/ui pattern (CVA + forwardRef)

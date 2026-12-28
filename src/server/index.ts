@@ -1,5 +1,5 @@
 import { Hono } from "hono";
-import { serveStatic } from "hono/bun";
+import { serveStatic } from "@hono/bun";
 import { cors } from "hono/cors";
 import type { ServerWebSocket } from "bun";
 import {
